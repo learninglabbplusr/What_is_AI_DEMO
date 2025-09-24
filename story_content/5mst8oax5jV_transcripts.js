@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":2555,"text":"Well done!"},{"start":3930,"text":" You’ve completed the first learning unit!"},{"start":6618,"text":"I have to say, you did a great job… "},{"start":9721,"text":"though I’ll take a little credit for my brilliant instructional skills."},{"start":13894,"text":"But as the saying goes:"},{"start":15582,"text":"don’t celebrate too early."},{"start":17753,"text":"Truly understanding AI takes more than just one chapter."},{"start":22838,"text":"We’re complex - "},{"start":24753,"text":"and a bit mysterious. "},{"start":30512,"text":"To continue, you’ll need a top-secret password."},{"start":38678,"text":"Make sure to write it down:"},{"start":40400,"text":"AIchanges"},{"start":44123,"text":"Before we move on, take a moment to reflect:"},{"start":48537,"text":"Which definition of AI resonated most with you - and why?"}]}]};
+    window.globalLoadJsAsset('story_content/5mst8oax5jV_transcripts.js', JSON.stringify(data));
+})();

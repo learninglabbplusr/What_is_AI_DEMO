@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":1,"text":"In 2018, Artificial Intelligence took another major leap forward"},{"start":4676,"text":"with the development of large language models."},{"start":8024,"text":"These systems - such as GPT-2 and GPT-3 -"},{"start":13152,"text":"transformed how machines understand and generate human language."},{"start":18328,"text":"Trained on billions of texts, they can write human-like content,"},{"start":22907,"text":"respond to complex questions,"},{"start":25079,"text":" and even create original ideas."},{"start":28516,"text":"Their remarkable ability to process and produce natural language"},{"start":32378,"text":"has significantly expanded the role of AI in areas like"},{"start":35746,"text":" customer service, "},{"start":37128,"text":"content creation, and research -"},{"start":39967,"text":"opening up new possibilities for how humans and machines interact."}]}]};
+    window.globalLoadJsAsset('story_content/5gUZY56MhnW_transcripts.js', JSON.stringify(data));
+})();
